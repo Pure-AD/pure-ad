@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pure-ad"
+version = "0.1.0"
+description = "PUrity-corrected Robust Evaluation for Anomaly Detection: auditing and correcting AD metrics under label noise and base-rate rarity."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Pure-AD" }]
+keywords = [
+    "anomaly detection", "label noise", "evaluation", "AUROC", "AUPRC",
+    "class imbalance", "benchmark reliability",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "scikit-learn>=1.2",
+    "pyod>=2.0",
+    "pandas>=2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Pure-AD/pure-ad"
+Repository = "https://github.com/Pure-AD/pure-ad"
+
+[project.optional-dependencies]
+deep = ["torch>=2.0"]  # for the neural detectors (AutoEncoder, DeepSVDD, DIF)
+
+[tool.setuptools]
+packages = ["puread"]

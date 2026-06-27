@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Data (downloaded benchmarks) and run outputs
+data/**
+!data/README.md
+results/**
+!results/.gitkeep
+
+# OS / editor
+.DS_Store
+.ipynb_checkpoints/
+
+# LaTeX / PDFs
+*.pdf
