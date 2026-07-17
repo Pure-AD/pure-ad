@@ -1,8 +1,6 @@
-# PURE-AD — PUrity-corrected Robust Evaluation for Anomaly Detection
+# The 𝛽/𝜋 Law: Label-Noise Amplification in Anomaly-Detection Evaluation
 
-Code for *The β/π Law: Label-Noise Amplification in Anomaly-Detection Evaluation*.
-
-PURE-AD quantifies, and corrects for, how small label-error rates distort
+This paper quantifies, and corrects for, how small label-error rates distort
 anomaly-detection (AD) evaluation when the anomaly class is rare. The damage is
 governed not by the raw majority-class error rate `β` but by the ratio
 **ρ = β / π** (error rate over prevalence), through the **positive-label purity**
